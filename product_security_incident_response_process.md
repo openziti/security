@@ -6,7 +6,7 @@ Various inputs will enter items for consideration into this process.  These will
 
 **Reporting:** Researchers and users finding security vulnerabilities should report them via security@openziti.io or security@netfoundry.io.  Please include as much information as possible, and GitHub handles, email, name, or other identification you would like to be used for attribution of the discovery of the issue.
 
-Any questions regarding the assignment decisions of CVEs or other matters related to the performance of NetFoundry as a CNA should also be reported via security@openziti.io or security@netfoundry.io.  
+Any questions regarding the assignment decisions of CVEs or other matters related to the performance of NetFoundry as a CNA should also be reported via security@openziti.org or security@netfoundry.io.  
 
 
 Upon receiving the potential vulnerability information, the first step is to assess the severity and potential impact of any exploitation of the vulnerability.   In assessing the potential impact, we must determine if there is any impact.  To designate a reported vulnerability as no impact and therefore not applicable, clear reasoning must be applied that proves to a reasonable and competent person that there is no path of exploitation of the vulnerability in the software as released.  For example, the OpenZiti repository v1.1.15 contains a dependency for disintegration/imaging v1.6.2 (indirectly).  Github's Dependabot process has reported a vulnerability in this package indicating a possible panic due to a crafted TIFF file being processed.  There is no interface in the software to initiate the processing of an image file, therefore there is no way in which this vulnerability could be exploited once the software is deployed.   
